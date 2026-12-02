@@ -16,7 +16,7 @@ SMBIOS: `MacBookPro16,2`
 | **GPU** | Intel HD Graphics 620 (Kaby Lake iGPU) — via WhateverGreen |
 | **Display** | Built-in LVDS / eDP panel (Display-30e4-521 kext) |
 | **RAM** | Upgradable (DDR4 SO-DIMM) |
-| **Storage** | NVMe SSD — via NVMeFix |
+| **Storage** | Enclosure SSD — via USBMAP |
 | **WiFi** | Intel Wireless — `itlwm` (via HeliPort; `AirportItlwm` nonaktif untuk Tahoe) |
 | **Bluetooth** | Intel Bluetooth — `IntelBluetoothFirmware` + `IntelBTPatcher` (`-ibtcompatbeta`) + `BlueToolFixup` |
 | **Ethernet** | Intel I219-LM — `IntelMausi` |
