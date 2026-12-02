@@ -52,144 +52,166 @@
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 External</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS03</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 3</string>
 						<key>usb-port-number</key>
 						<data>
 						AwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						BAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>WWAN Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS06</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 6</string>
 						<key>usb-port-number</key>
 						<data>
 						BgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS07</key>
 					<dict>
 						<key>Comment</key>
 						<string>Bluetooth Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS08</key>
 					<dict>
 						<key>Comment</key>
 						<string>Camera Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						CAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS09</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 9 (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS10</key>
+					<dict>
+						<key>Comment</key>
+						<string>Bluetooth Internal (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS01</key>
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 SuperSpeed</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS03</key>
 					<dict>
 						<key>Comment</key>
 						<string>Card Reader Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						DwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						EAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>USB-C Thunderbolt 3</string>
-						<key>usb-port-type</key>
-						<integer>9</integer>
 						<key>usb-port-number</key>
 						<data>
 						EQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>9</integer>
 					</dict>
 				</dict>
 			</dict>
@@ -226,149 +248,367 @@
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 External</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS03</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 3</string>
 						<key>usb-port-number</key>
 						<data>
 						AwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						BAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>WWAN Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS06</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 6</string>
 						<key>usb-port-number</key>
 						<data>
 						BgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS07</key>
 					<dict>
 						<key>Comment</key>
 						<string>Bluetooth Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS08</key>
 					<dict>
 						<key>Comment</key>
 						<string>Camera Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						CAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS09</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 9 (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS10</key>
+					<dict>
+						<key>Comment</key>
+						<string>Bluetooth Internal (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS01</key>
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 SuperSpeed</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS03</key>
 					<dict>
 						<key>Comment</key>
 						<string>Card Reader Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						DwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						EAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>USB-C Thunderbolt 3</string>
-						<key>usb-port-type</key>
-						<integer>9</integer>
 						<key>usb-port-number</key>
 						<data>
 						EQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>9</integer>
 					</dict>
 				</dict>
 			</dict>
 			<key>model</key>
 			<string>MacBookPro15,2</string>
+		</dict>
+		<key>MacBookPro16,2-XHC</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.apple.driver.AppleUSBHostMergeProperties</string>
+			<key>IOClass</key>
+			<string>AppleUSBHostMergeProperties</string>
+			<key>IOParentMatch</key>
+			<dict>
+				<key>IOPropertyMatch</key>
+				<dict>
+					<key>pcidebug</key>
+					<string>0:20:0</string>
+				</dict>
+			</dict>
+			<key>IOProviderClass</key>
+			<string>AppleUSBXHCISPTLP</string>
+			<key>IOProviderMergeProperties</key>
+			<dict>
+				<key>kUSBMuxEnabled</key>
+				<true/>
+				<key>port-count</key>
+				<data>
+				EQAAAA==
+				</data>
+				<key>ports</key>
+				<dict>
+					<key>HS01</key>
+					<dict>
+						<key>Comment</key>
+						<string>Left USB 3.0 External</string>
+						<key>usb-port-number</key>
+						<data>
+						AQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>HS02</key>
+					<dict>
+						<key>Comment</key>
+						<string>Right USB 3.0 External (Back)</string>
+						<key>usb-port-number</key>
+						<data>
+						AgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>HS03</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 3</string>
+						<key>usb-port-number</key>
+						<data>
+						AwAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS04</key>
+					<dict>
+						<key>Comment</key>
+						<string>Right USB 3.0 External (Front)</string>
+						<key>usb-port-number</key>
+						<data>
+						BAAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>HS05</key>
+					<dict>
+						<key>Comment</key>
+						<string>WWAN Internal</string>
+						<key>usb-port-number</key>
+						<data>
+						BQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS06</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 6</string>
+						<key>usb-port-number</key>
+						<data>
+						BgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS07</key>
+					<dict>
+						<key>Comment</key>
+						<string>Bluetooth Internal</string>
+						<key>usb-port-number</key>
+						<data>
+						BwAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS08</key>
+					<dict>
+						<key>Comment</key>
+						<string>Camera Internal</string>
+						<key>usb-port-number</key>
+						<data>
+						CAAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS09</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 9 (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS10</key>
+					<dict>
+						<key>Comment</key>
+						<string>Bluetooth Internal (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>SS01</key>
+					<dict>
+						<key>Comment</key>
+						<string>Left USB 3.0 SuperSpeed</string>
+						<key>usb-port-number</key>
+						<data>
+						DQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>SS02</key>
+					<dict>
+						<key>Comment</key>
+						<string>Right USB 3.0 SuperSpeed (Back)</string>
+						<key>usb-port-number</key>
+						<data>
+						DgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>SS03</key>
+					<dict>
+						<key>Comment</key>
+						<string>Card Reader Internal</string>
+						<key>usb-port-number</key>
+						<data>
+						DwAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>SS04</key>
+					<dict>
+						<key>Comment</key>
+						<string>Right USB 3.0 SuperSpeed (Front)</string>
+						<key>usb-port-number</key>
+						<data>
+						EAAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>SS05</key>
+					<dict>
+						<key>Comment</key>
+						<string>USB-C Thunderbolt 3</string>
+						<key>usb-port-number</key>
+						<data>
+						EQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>9</integer>
+					</dict>
+				</dict>
+			</dict>
+			<key>model</key>
+			<string>MacBookPro16,2</string>
 		</dict>
 		<key>MacBookPro16,3-XHC</key>
 		<dict>
@@ -400,144 +640,166 @@
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 External</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						AgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS03</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 3</string>
 						<key>usb-port-number</key>
 						<data>
 						AwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 External (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						BAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>HS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>WWAN Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS06</key>
 					<dict>
 						<key>Comment</key>
-						<string>Disabled / Unused</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
+						<string>Internal Port 6</string>
 						<key>usb-port-number</key>
 						<data>
 						BgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS07</key>
 					<dict>
 						<key>Comment</key>
 						<string>Bluetooth Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						BwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>HS08</key>
 					<dict>
 						<key>Comment</key>
 						<string>Camera Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						CAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS09</key>
+					<dict>
+						<key>Comment</key>
+						<string>Internal Port 9 (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
+					</dict>
+					<key>HS10</key>
+					<dict>
+						<key>Comment</key>
+						<string>Bluetooth Internal (T470)</string>
+						<key>usb-port-number</key>
+						<data>
+						CgAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS01</key>
 					<dict>
 						<key>Comment</key>
 						<string>Left USB 3.0 SuperSpeed</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS02</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Back)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						DgAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS03</key>
 					<dict>
 						<key>Comment</key>
 						<string>Card Reader Internal</string>
-						<key>usb-port-type</key>
-						<integer>255</integer>
 						<key>usb-port-number</key>
 						<data>
 						DwAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>255</integer>
 					</dict>
 					<key>SS04</key>
 					<dict>
 						<key>Comment</key>
 						<string>Right USB 3.0 SuperSpeed (Front)</string>
-						<key>usb-port-type</key>
-						<integer>3</integer>
 						<key>usb-port-number</key>
 						<data>
 						EAAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
 					</dict>
 					<key>SS05</key>
 					<dict>
 						<key>Comment</key>
 						<string>USB-C Thunderbolt 3</string>
-						<key>usb-port-type</key>
-						<integer>9</integer>
 						<key>usb-port-number</key>
 						<data>
 						EQAAAA==
 						</data>
+						<key>usb-port-type</key>
+						<integer>9</integer>
 					</dict>
 				</dict>
 			</dict>
