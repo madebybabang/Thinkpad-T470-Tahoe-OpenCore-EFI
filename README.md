@@ -2,8 +2,8 @@
 
 ![macOS Tahoe on ThinkPad T470](assets/macos-tahoe-thinkpad-t470.jpg)
 
-macOS Hackintosh EFI untuk **Lenovo ThinkPad T470 (Tahoe)** menggunakan **OpenCore**.  
-SMBIOS: `MacBookPro15,2`
+macOS Hackintosh EFI untuk **Lenovo ThinkPad T470 (macOS Tahoe)** menggunakan **OpenCore**.  
+SMBIOS: `MacBookPro16,2`
 
 ---
 
@@ -17,16 +17,17 @@ SMBIOS: `MacBookPro15,2`
 | **Display** | Built-in LVDS / eDP panel (Display-30e4-521 kext) |
 | **RAM** | Upgradable (DDR4 SO-DIMM) |
 | **Storage** | NVMe SSD — via NVMeFix |
-| **WiFi** | Intel Wireless — AirportItlwm / itlwm |
-| **Bluetooth** | Intel Bluetooth — IntelBluetoothFirmware + IntelBTPatcher + BlueToolFixup |
-| **Ethernet** | Intel I219-LM — IntelMausi |
-| **Audio** | AppleALC + SimpleHDA |
-| **Trackpad** | VoodooI2C + VoodooI2CHID + VoodooRMI + VoodooSMBus |
-| **Keyboard** | VoodooPS2Controller + BrightnessKeys |
-| **Battery** | SMCBatteryManager |
-| **USB** | USBMap (custom mapped) |
-| **Light Sensor** | SMCLightSensor + YogaSMC |
-| **USB Tethering** | HoRNDIS |
+| **WiFi** | Intel Wireless — `itlwm` (via HeliPort; `AirportItlwm` nonaktif untuk Tahoe) |
+| **Bluetooth** | Intel Bluetooth — `IntelBluetoothFirmware` + `IntelBTPatcher` (`-ibtcompatbeta`) + `BlueToolFixup` |
+| **Ethernet** | Intel I219-LM — `IntelMausi` |
+| **Audio** | `AppleALC` + `SimpleHDA` (`layout-id = 3`) |
+| **Trackpad** | `VoodooPS2Controller` (`VoodooPS2Trackpad` + `VoodooPS2Mouse` + `VoodooInput`) |
+| **Keyboard** | `VoodooPS2Controller` (`VoodooPS2Keyboard`) + `BrightnessKeys` |
+| **Battery** | `SMCBatteryManager` |
+| **USB** | `USBMap` (custom mapped `HS01`–`HS10` + `SS01`–`SS05`, `MacBookPro16,2-XHC`) |
+| **Light Sensor** | `SMCLightSensor` + `YogaSMC` |
+| **Undervolt** | `VoltageShift` |
+| **USB Tethering** | `HoRNDIS` (nonaktif by default) |
 
 ---
 
@@ -55,17 +56,17 @@ EFI/
 | **Core** | Lilu, VirtualSMC |
 | **GPU** | WhateverGreen |
 | **Audio** | AppleALC, SimpleHDA |
-| **WiFi** | AirportItlwm, itlwm, IO80211FamilyLegacy, IOSkywalkFamily |
-| **Bluetooth** | IntelBluetoothFirmware, IntelBTPatcher, BlueToolFixup |
-| **Ethernet** | IntelMausi |
-| **Trackpad** | VoodooI2C, VoodooI2CHID, VoodooRMI, VoodooSMBus |
-| **Keyboard** | VoodooPS2Controller, BrightnessKeys |
-| **Battery** | SMCBatteryManager, SMCLightSensor, SMCProcessor, SMCSuperIO |
-| **NVMe** | NVMeFix |
-| **USB** | USBMap |
-| **CPU Power** | CPUFriend, CPUFriendDataProvider |
-| **Sensor** | YogaSMC |
-| **USB Tether** | HoRNDIS |
+| **WiFi** | `itlwm` (aktif; `AirportItlwm`, `IO80211FamilyLegacy`, `IOSkywalkFamily` nonaktif) |
+| **Bluetooth** | `IntelBluetoothFirmware`, `IntelBTPatcher`, `BlueToolFixup` |
+| **Ethernet** | `IntelMausi` |
+| **Trackpad** | `VoodooPS2Trackpad`, `VoodooPS2Mouse`, `VoodooInput` (`VoodooRMI`, `VoodooSMBus`, `VoodooI2C` nonaktif) |
+| **Keyboard** | `VoodooPS2Controller`, `VoodooPS2Keyboard`, `BrightnessKeys` |
+| **Battery** | `SMCBatteryManager`, `SMCLightSensor`, `SMCProcessor`, `SMCSuperIO` |
+| **NVMe** | `NVMeFix` |
+| **USB** | `USBMap` |
+| **CPU Power** | `CPUFriend`, `CPUFriendDataProvider`, `VoltageShift` |
+| **Sensor** | `YogaSMC` |
+| **USB Tether** | `HoRNDIS` (nonaktif) |
 | **Fix** | RTCMemoryFixup, HibernationFixup, RestrictEvents, NoTouchID, AMFIPass |
 | **Display** | Display-30e4-521 |
 
@@ -92,14 +93,14 @@ EFI/
 
 ---
 
-## 🚀 Perubahan Terbaru (2026-11-28)
+## 🚀 Perubahan Terbaru (2026-12-02)
 
-- ✅ Update semua **kexts** ke versi terbaru
-- ✅ Refresh **SSDT ACPI** tables
-- ✅ Update **OpenCore drivers** (OpenRuntime, OpenCanopy, HfsPlus, AudioDxe, dll)
-- ✅ Update `config.plist` + backup copies tersimpan
-- ✅ Fix mode file (permissions) di Resources & Tools
-- ✅ Tambah README lengkap
+- ✅ Update SMBIOS ke **`MacBookPro16,2`** (didukung resmi di macOS Tahoe)
+- ✅ Fix **Trackpad** via `VoodooPS2Trackpad` + `VoodooPS2Mouse` + `VoodooInput` (menonaktifkan `VoodooRMI`/`VoodooSMBus` agar tidak konflik)
+- ✅ Fix **Bluetooth** di macOS Tahoe dengan `-ibtcompatbeta`, NVRAM `Delete`/`Add` Bluetooth keys, dan membuka seluruh port `HS01`–`HS10` di `USBMap.kext` (`MacBookPro16,2-XHC`)
+- ✅ Fix ACPI patch `XHC: _UPC to XUPC` (`TableLength = 0`) agar cocok dengan BIOS T470
+- ✅ Set `AppleCpuPmCfgLock = False` (Kaby Lake menggunakan `AppleXcpmCfgLock`)
+- ✅ Sertakan `VoltageShift.kext` untuk undervolt Intel Core i5-7300U
 
 ---
 
@@ -107,7 +108,7 @@ EFI/
 
 | Field | Value |
 |---|---|
-| **SystemProductName** | MacBookPro15,2 |
+| **SystemProductName** | MacBookPro16,2 |
 | **SystemMemoryStatus** | Upgradable |
 
 > [!WARNING]
@@ -118,9 +119,10 @@ EFI/
 ## 📥 Cara Pakai
 
 1. Clone repo ini
-2. Copy folder `EFI/` ke EFI System Partition (ESP) laptop kamu
-3. Sesuaikan `config.plist` dengan hardware spesifik kamu (jika diperlukan)
-4. Reboot dan pilih entry OpenCore
+2. Copy folder `BOOT/` dan `OC/` ke dalam folder `EFI/` pada EFI System Partition (ESP) laptop kamu
+3. Generate Serial Number, MLB, dan UUID baru untuk `MacBookPro16,2` menggunakan [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS)
+4. Reboot, pilih **Reset NVRAM** di menu OpenCore, lalu boot ke macOS Tahoe
+5. Untuk Wi-Fi via `itlwm`, gunakan aplikasi **HeliPort** di macOS
 
 ---
 
