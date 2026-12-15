@@ -16,7 +16,7 @@ SMBIOS: `MacBookPro16,2`
 | **GPU** | Intel HD Graphics 620 (Kaby Lake iGPU) — via WhateverGreen |
 | **Display** | Built-in LVDS / eDP panel (Display-30e4-521 kext) |
 | **RAM** | Upgradable (DDR4 SO-DIMM) |
-| **Storage** | Enclosure SSD — via USBMAP |
+| **Storage** | Internal SATA SSD (Boot mandiri dari disk0s1) + USB-C Storage |
 | **WiFi** | Intel Wireless — `itlwm` (via HeliPort; `AirportItlwm` nonaktif untuk Tahoe) |
 | **Bluetooth** | Intel Bluetooth — `IntelBluetoothFirmware` + `IntelBTPatcher` (`-ibtcompatbeta`) + `BlueToolFixup` |
 | **Ethernet** | Intel I219-LM — `IntelMausi` |
@@ -24,7 +24,7 @@ SMBIOS: `MacBookPro16,2`
 | **Trackpad** | `VoodooPS2Controller` (`VoodooPS2Trackpad` + `VoodooPS2Mouse` + `VoodooInput`) |
 | **Keyboard** | `VoodooPS2Controller` (`VoodooPS2Keyboard`) + `BrightnessKeys` |
 | **Battery** | `SMCBatteryManager` |
-| **USB** | `USBMap` (custom mapped `HS01`–`HS10` + `SS01`–`SS05`, `MacBookPro16,2-XHC`) |
+| **USB** | `USBPorts.kext` (Custom mapped Hackintool < 15 port/kontroler, JHL6240 TypeC+Sw) |
 | **Light Sensor** | `SMCLightSensor` + `YogaSMC` |
 | **Undervolt** | `VoltageShift` |
 | **USB Tethering** | `HoRNDIS` (nonaktif by default) |
@@ -39,7 +39,6 @@ EFI/
 │   └── BOOTx64.efi          # Fallback bootloader
 └── OC/
     ├── config.plist          # Konfigurasi utama OpenCore
-    ├── config.plist.backup   # Backup konfigurasi
     ├── ACPI/                 # SSDT custom
     ├── Drivers/              # OpenCore drivers
     ├── Kexts/                # Kernel extensions
@@ -63,7 +62,7 @@ EFI/
 | **Keyboard** | `VoodooPS2Controller`, `VoodooPS2Keyboard`, `BrightnessKeys` |
 | **Battery** | `SMCBatteryManager`, `SMCLightSensor`, `SMCProcessor`, `SMCSuperIO` |
 | **NVMe** | `NVMeFix` |
-| **USB** | `USBMap` |
+| **USB** | `USBPorts` |
 | **CPU Power** | `CPUFriend`, `CPUFriendDataProvider`, `VoltageShift` |
 | **Sensor** | `YogaSMC` |
 | **USB Tether** | `HoRNDIS` (nonaktif) |
@@ -87,9 +86,19 @@ EFI/
 | SSDT-KBRD / SSDT-KBTA | Keyboard |
 | SSDT-PNLF | Brightness control |
 | SSDT-SLEEP | Sleep/wake fix |
+| SSDT-TB3 | Fix hot-plug USB-C / Thunderbolt 3 JHL6240 (RP09) |
 | SSDT-UTILS | Utilities |
 | SSDT-XHC | USB controller |
 | SSDT-YOGASMC | YogaSMC support |
+
+---
+
+## 🚀 Perubahan Terbaru v1.4.0 (2026-12-16)
+
+- ✅ Migrasi *boot* mandiri ke partisi EFI internal (`disk0s1`) dengan dukungan TRIM SSD aktif
+- ✅ Pemetaan ulang USB via Hackintool (`USBPorts.kext`) di bawah batas 15 port per kontroler serta konfigurasi `TypeC+Sw` untuk seluruh jalur USB-C `JHL6240` (`HS01`, `HS02`, `SS03`, `SS04`)
+- ✅ Penambahan `SSDT-TB3.aml` (injeksi `PCIHotPlug` & `TB3Active` pada `\_SB.PCI0.RP09`) untuk memulihkan *hot-plug* USB-C tanpa restart
+- ✅ Optimasi *sleep/wake* (`hibernatemode 0`, `powernap 0`) bebas *instant wake*
 
 ---
 
