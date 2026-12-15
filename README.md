@@ -1,6 +1,8 @@
 # ThinkPad T470 (Tahoe) — OpenCore EFI
 
-![macOS Tahoe on ThinkPad T470](assets/macos-tahoe-thinkpad-t470.jpg)
+<img width="2688" height="1512" alt="images" src="https://github.com/user-attachments/assets/0c666807-6c5b-4a9a-a069-32d3892e8afc" />
+
+
 
 macOS Hackintosh EFI untuk **Lenovo ThinkPad T470 (macOS Tahoe)** menggunakan **OpenCore**.  
 SMBIOS: `MacBookPro16,2`
