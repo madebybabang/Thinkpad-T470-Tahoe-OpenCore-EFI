@@ -1,4 +1,4 @@
-# ThinkPad T470 (Tahoe) — OpenCore EFI
+# Lenovo ThinkPad T470 OpenCore EFI — macOS Tahoe 26 (i5-7300U / HD 620)
 
 
 <img width="2688" height="1512" alt="macos-tahoe-image" src="https://github.com/user-attachments/assets/677f64cb-239a-4be9-93e6-458aab37095a" />
